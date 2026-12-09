@@ -20,17 +20,14 @@ Phase 02 – Data Foundation	Data collection, preprocessing and EDA	Data validat
 Phase 03 – Model Development	Ridge, LightGBM and portfolio backtesting	Model training, hyperparameter tuning, evaluation and evidence-based model selection
 Phase 04 – System Integration	Streamlit prototype, SQLite and testing	Modular development, visualization, audit logging, debugging and safe defaults
 Phase 05 – Finalization and Presentation	Final documentation and professional presentation	Communicating technical work, results, limitations and practical applications
-Project Workflow
-## Project Workflow
-
-```mermaid
-flowchart LR
-    A[Problem definition] --> B[Data collection and EDA]
-    B --> C[Model development]
-    C --> D[Evaluation and optimization]
-    D --> E[System integration]
-    E --> F[Testing and presentation]
-
+##Project Workflow
+Stage	Focus
+1. Problem definition	Scope the goal and requirements
+2. Data collection and EDA	Gather data and run exploratory analysis
+3. Model development	Build and train the core model
+4. Evaluation and optimization	Validate performance and tune results
+5. System integration	Connect components into the pipeline
+6. Testing and presentation	Verify reliability and present outcomes
 ##Technical Skills and Tools
 Area	Technologies and concepts
 Programming	Python, modular software design
